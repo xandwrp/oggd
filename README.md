@@ -4,6 +4,8 @@
 
 A Godot 4 editor plugin that adds right-click conversion of audio files to OGG Vorbis directly from the FileSystem dock.
 
+Version frozen, no plans to maintain this beyond release.
+
 ## Requirements
 
 - Godot 4+
